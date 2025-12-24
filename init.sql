@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS crypto_prices(
+    id SERIAL PRIMARY KEY,
+    crypto VARCHAR(50) NOT NULL,
+    price_usd DECIMAL(18,8) NOT NULL,
+    fetched_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
